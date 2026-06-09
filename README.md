@@ -6,7 +6,7 @@ The objective of this project is to create an interactive sales dashboard that v
 
 ## Dataset
 
-**Dataset Used:** Superstore Sales Dataset
+**Dataset Used:** Sample - Superstore.csv
 
 **Columns Used:**
 
@@ -19,7 +19,6 @@ The objective of this project is to create an interactive sales dashboard that v
 ## Tools Used
 
 * Power BI Desktop
-* Microsoft Excel (for data preparation)
 * Python (Pandas for data cleaning)
 * DAX (Data Analysis Expressions)
 

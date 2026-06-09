@@ -1,0 +1,19 @@
+Sales Dashboard INSIGHTS
+
+Sales over Months
+
+Sales fluctuated throughout the period, with the highest sales recorded in early 2016.
+Sales showed an overall upward trend from 2014 to 2017 despite periodic declines.
+Strong sales peaks were observed in early 2016 and early 2017, indicating seasonal growth.
+
+ Sales by Region
+
+The West region generated the highest sales among all regions.
+East and Central regions contributed significantly to overall revenue.
+The South region recorded the lowest sales performance.
+
+ Sales by Category
+
+Technology was the top-performing category, contributing 38.14% of total sales.
+Furniture accounted for 32.63% of sales, making it the second-largest category.
+Office Supplies contributed 29.23% of total sales, the smallest share among categories.

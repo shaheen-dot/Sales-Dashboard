@@ -53,8 +53,8 @@ A clean and interactive Power BI dashboard was successfully developed to analyze
 
 ## Files Included
 
-* Power BI Dashboard File (`Simple_Sales_Dashboard.pbix`)
-* Insights Report (`Simple_Sales_Insights.txt`)
+* Power BI Dashboard File (`Sales_Dashboard.pbix`)
+* Insights Report (`Sales_Insights.txt`)
 * Dashboard Screenshot (`screenshot.png`)
 * Raw Dataset (`Sample - Superstore.csv`)
 * Cleaned Dataset (`Superstore_Cleaned.csv`)

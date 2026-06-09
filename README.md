@@ -1,4 +1,4 @@
-# Simple Sales Dashboard
+# Sales Dashboard
 
 ## Objective
 
